@@ -1,0 +1,14 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# 临时文件与中间大数据
+*.log
+.DS_Store
+results/*.npz
