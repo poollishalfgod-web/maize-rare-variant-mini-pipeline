@@ -12,3 +12,7 @@ __pycache__/
 *.log
 .DS_Store
 results/*.npz
+
+# 中间数据与运行结果
+data/
+results/
